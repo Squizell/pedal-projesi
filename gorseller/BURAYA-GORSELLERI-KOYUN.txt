@@ -1,0 +1,2 @@
+Grid Garden ve Figma ekran görüntülerini bu klasöre koyun.
+Dosya adları README.md içindeki adlarla aynı olmalı.

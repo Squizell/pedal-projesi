@@ -1,0 +1,204 @@
+/* Bisikletçi Pedal · ORTAK STİL
+   Sahibi: Sude Naz Altın (proje koordinasyonu)
+   Tüm sayfalar bu dosyayı kullanır. Değişiklik yapmadan önce takıma haber verin.
+
+   Renk kuralı (renk körü ortak için):
+   - Bilgi ASLA yalnız renkle verilmez; renk her zaman simge + yazıyla birlikte gelir.
+   - Mavi / turuncu ailesi kullanılır (kırmızı-yeşil çifti kullanılmaz).
+   - Metin kontrastları WCAG AA (en az 4.5:1) üzerindedir. */
+
+/* ==========================================================
+   MÜŞTERİ STİL REHBERİ · 5 renk + 2 yazı tipi
+   Marka renkleri ve yazı tipleri yalnızca bu bloktan değişir.
+   ========================================================== */
+:root {
+  /* --- 5 RENKLİK PALET --- */
+  --renk-ana:   #0B4F8A;  /* 1 · Deniz mavisi: bağlantılar, vurgu çerçeveleri */
+  --renk-koyu:  #083A67;  /* 2 · Gece mavisi: üst bant, tablo başlığı, alt bilgi */
+  --renk-vurgu: #F2A900;  /* 3 · Pedal sarısı: ana düğme, "Dolu" etiketi */
+  --renk-metin: #14213D;  /* 4 · Koyu lacivert: gövde metni */
+  --renk-zemin: #F3F6FA;  /* 5 · Açık buz mavisi: kart ve bölüm zeminleri */
+  /* (Beyaz #FFF sayfa zemini olarak nötr kabul edilir, palet dışıdır.) */
+
+  /* --- 2 YAZI TİPİ --- */
+  --font-baslik: "Nunito", "Trebuchet MS", "Segoe UI", sans-serif; /* başlıklar (Google Fonts, Figma'da da var) */
+  --font-metin:  "Inter", system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif; /* gövde (Google Fonts, Figma'da da var) */
+
+  /* --- Paletten türeyen yardımcı değişkenler (yeni renk eklemez) --- */
+  --ink: var(--renk-metin);
+  --muted: color-mix(in srgb, var(--renk-metin) 85%, white);
+  --bg: #FFFFFF;
+  --paper: var(--renk-zemin);
+  --line: color-mix(in srgb, var(--renk-metin) 50%, white);
+
+  --brand: var(--renk-ana);
+  --brand-dark: var(--renk-koyu);
+  --accent: var(--renk-vurgu);
+  --accent-ink: var(--renk-metin);
+
+  /* Müsait: açık zemin, düz mavi çerçeve, ✔ simgesi */
+  --ok-bg: var(--renk-zemin);
+  --ok-ink: var(--renk-koyu);
+  --ok-line: var(--renk-ana);
+
+  /* Dolu: sarı zemin, kesik koyu çerçeve, ✖ simgesi */
+  --no-bg: var(--renk-vurgu);
+  --no-ink: var(--renk-metin);
+  --no-line: var(--renk-metin);
+
+  --radius: 14px;
+}
+
+* { box-sizing: border-box; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  margin: 0;
+  font: 1rem/1.65 var(--font-metin);
+  color: var(--ink);
+  background: var(--bg);
+}
+
+.wrap { max-width: 1040px; margin: 0 auto; padding: 0 16px; }
+.section { padding-top: 32px; padding-bottom: 32px; }
+
+h1, h2, h3 { font-family: var(--font-baslik); line-height: 1.25; margin: 0 0 .5em; }
+h1 { font-size: clamp(1.8rem, 5vw, 2.6rem); }
+h2 { font-size: clamp(1.35rem, 3.5vw, 1.7rem); }
+h3 { font-size: 1.15rem; }
+p { margin: 0 0 1em; }
+.lead { font-size: 1.15rem; color: var(--muted); max-width: 60ch; }
+.small { font-size: .9rem; }
+
+a { color: var(--brand); text-underline-offset: 3px; }
+a:hover { color: var(--brand-dark); }
+
+:focus-visible {
+  outline: 3px solid var(--ink);
+  outline-offset: 3px;
+  border-radius: 4px;
+}
+
+/* İçeriğe geç bağlantısı (klavye kullanıcıları için) */
+.skip {
+  position: absolute; left: -999px; top: 8px; z-index: 10;
+  background: #fff; color: var(--ink);
+  padding: 10px 14px; border-radius: 8px; border: 2px solid var(--ink);
+}
+.skip:focus { left: 8px; }
+
+/* ---------- Üst menü ---------- */
+.site-header { background: var(--brand-dark); color: #fff; }
+.site-header :focus-visible { outline-color: #fff; }
+
+.bar {
+  display: flex; flex-wrap: wrap; align-items: center;
+  justify-content: space-between; gap: 8px 24px;
+  padding-top: 10px; padding-bottom: 10px;
+}
+.logo {
+  color: #fff; font-weight: 800; font-size: 1.25rem;
+  text-decoration: none; padding: 8px 0;
+}
+.logo:hover { color: #fff; }
+
+.site-header nav ul {
+  list-style: none; margin: 0; padding: 0;
+  display: flex; flex-wrap: wrap; gap: 4px;
+}
+.site-header nav a {
+  display: block; min-height: 44px;
+  padding: 10px 12px; border-radius: 8px;
+  color: #fff; font-weight: 600; text-decoration: none;
+}
+.site-header nav a:hover { background: rgba(255, 255, 255, .18); color: #fff; }
+/* Açık sayfa: renk + kalın alt çizgi (yalnız renkle belirtilmez) */
+.site-header nav a[aria-current="page"] {
+  background: #fff; color: var(--brand-dark);
+  box-shadow: inset 0 -5px 0 var(--accent);
+}
+
+/* ---------- Sayfa başlığı / hero ---------- */
+.page-head { background: var(--paper); border-bottom: 1px solid var(--line); padding: 32px 0 20px; }
+.hero { background: var(--paper); border-bottom: 1px solid var(--line); padding: 36px 0; }
+.hero .wrap { display: flex; flex-wrap: wrap; gap: 24px; align-items: center; }
+.hero-text { flex: 1 1 320px; min-width: 0; }
+.hero-art { flex: 1 1 220px; width: 100%; max-width: 360px; height: auto; margin: 0 auto; }
+
+/* ---------- Düğmeler ---------- */
+.actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 8px; }
+.btn {
+  display: inline-block; min-height: 48px;
+  padding: 12px 22px; border-radius: 12px; border: 2px solid transparent;
+  font-weight: 700; text-decoration: none; text-align: center;
+}
+.btn-primary { background: var(--accent); color: var(--accent-ink); }
+.btn-primary:hover { background: color-mix(in srgb, var(--renk-vurgu) 85%, white); color: var(--accent-ink); }
+.btn-ghost { background: #fff; color: var(--brand-dark); border-color: var(--brand-dark); }
+.btn-ghost:hover { background: var(--paper); color: var(--brand-dark); }
+
+/* ---------- Kartlar ---------- */
+/* 9. hafta: kartlar CSS Grid ile. Telefonda 1, masaüstünde 3-4 sütun. */
+.grid { display: grid; gap: 16px; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); }
+.grid > * { min-width: 0; }
+
+/* İçerik + yan sütun */
+.layout { display: flex; flex-wrap: wrap; gap: 24px; align-items: flex-start; }
+.layout-main { flex: 2 1 340px; min-width: 0; }
+.layout-side { flex: 1 1 240px; min-width: 0; }
+.list-clean { list-style: none; margin: 0 0 1em; padding: 0; display: grid; gap: 8px; }
+.list-clean li { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 4px 12px; padding: 10px 0; border-bottom: 1px solid var(--line); }
+.card {
+  background: #fff; border: 2px solid var(--line);
+  border-radius: var(--radius); padding: 20px;
+}
+.card h3 { margin-bottom: .3em; }
+.card p:last-child { margin-bottom: 0; }
+.price { font-weight: 800; white-space: nowrap; }
+
+/* ---------- Bilgi kutusu ---------- */
+.note {
+  border-left: 6px solid var(--brand); background: var(--paper);
+  padding: 14px 16px; border-radius: 0 12px 12px 0; margin: 20px 0;
+}
+.note strong { display: block; }
+
+/* ---------- Tablolar ---------- */
+.table-scroll {
+  overflow-x: auto; border: 2px solid var(--line); border-radius: var(--radius);
+  background: #fff;
+}
+table { width: 100%; border-collapse: collapse; min-width: 480px; }
+caption { text-align: left; font-weight: 800; font-size: 1.1rem; padding: 14px 12px; }
+th, td { padding: 12px 10px; text-align: left; border-top: 1px solid var(--line); vertical-align: middle; }
+thead th { background: var(--brand-dark); color: #fff; border-top: 0; white-space: nowrap; }
+tbody th { font-weight: 700; }
+tbody tr:nth-child(even) { background: var(--paper); }
+.num { white-space: nowrap; font-variant-numeric: tabular-nums; }
+.scroll-ipucu { display: none; color: var(--muted); font-size: .9rem; margin: 6px 2px 0; }
+@media (max-width: 640px) { .scroll-ipucu { display: block; } }
+
+/* ---------- Durum etiketleri: renk + simge + yazı ---------- */
+.durum {
+  display: inline-flex; align-items: center; gap: 6px;
+  padding: 4px 12px; border-radius: 999px; border: 2px solid;
+  font-weight: 700; white-space: nowrap;
+}
+.durum-musait { background: var(--ok-bg); color: var(--ok-ink); border-color: var(--ok-line); border-style: solid; }
+.durum-dolu   { background: var(--no-bg); color: var(--no-ink); border-color: var(--no-line); border-style: dashed; }
+
+.legend { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; }
+.legend li { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 12px; }
+
+/* ---------- İletişim listesi ---------- */
+.info-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 12px; }
+.info-list li { display: flex; gap: 12px; align-items: baseline; }
+.info-list .etiket { font-weight: 700; min-width: 7rem; }
+.doldur { border-bottom: 2px dashed var(--muted); color: var(--muted); }
+
+/* ---------- Alt bilgi ---------- */
+.site-footer { background: var(--brand-dark); color: #fff; padding: 24px 0; margin-top: 32px; }
+.site-footer p { margin: 0 0 .3em; }
+.site-footer a { color: #fff; }
+.site-footer :focus-visible { outline-color: #fff; }

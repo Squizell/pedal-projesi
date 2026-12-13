@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kiralama fiyatları · Bisikletçi Pedal</title>
+  <meta name="description" content="Bisikletçi Pedal kiralama fiyatları: şehir, dağ ve çocuk bisikleti için saatlik, günlük ve haftalık ücretler. Kask ve kilit ücretsiz.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=Nunito:wght@700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="ortak/stil.css">
+</head>
+<body>
+  <!-- Sayfa sahibi: Yiğit Metin Manav · Kiralama sayfası -->
+  <a class="skip" href="#icerik">İçeriğe geç</a>
+
+  <header class="site-header">
+    <div class="wrap bar">
+      <a class="logo" href="index.html"><span aria-hidden="true">🚲</span> Bisikletçi Pedal</a>
+      <nav aria-label="Ana menü">
+        <ul>
+          <li><a href="index.html">Ana sayfa</a></li>
+          <li><a href="kiralama.html" aria-current="page">Kiralama</a></li>
+          <li><a href="tamir.html">Tamir</a></li>
+          <li><a href="hakkimizda.html">Hakkımızda</a></li>
+          <li><a href="iletisim.html">İletişim</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="icerik">
+    <section class="page-head">
+      <div class="wrap">
+        <h1>Kiralama fiyatları</h1>
+        <p class="lead">Sahil yolunda şehir, dağ ve çocuk bisikleti kiralayın. Hafta sonları bisikletlerin hepsi tükeniyor; erken gelmenizi öneririz.</p>
+      </div>
+    </section>
+
+    <section class="wrap section" aria-labelledby="tablo-baslik">
+      <h2 id="tablo-baslik">Fiyat tablosu</h2>
+
+      <div class="table-scroll" role="region" aria-labelledby="tablo-baslik" tabindex="0">
+        <table>
+          <caption>Bisiklet türüne göre saatlik, günlük ve haftalık kiralama ücretleri</caption>
+          <thead>
+            <tr>
+              <th scope="col">Bisiklet</th>
+              <th scope="col">Saatlik</th>
+              <th scope="col">Günlük</th>
+              <th scope="col">Haftalık</th>
+              <th scope="col">Durum</th>
+            </tr>
+          </thead>
+          <tbody>
+            <!-- DURUM sütunu örnek veridir; dükkân güncel durumu buradan değiştirir.
+                 Müsait:  <span class="durum durum-musait"><span aria-hidden="true">✔</span> Müsait</span>
+                 Dolu:    <span class="durum durum-dolu"><span aria-hidden="true">✖</span> Dolu</span>
+                 HAFTALIK fiyatlar henüz verilmedi: gelince "Sorunuz*" yerine yazın. -->
+            <tr>
+              <th scope="row">Şehir bisikleti</th>
+              <td class="num">80 TL</td>
+              <td class="num">350 TL</td>
+              <td>Sorunuz*</td>
+              <td><span class="durum durum-dolu"><span aria-hidden="true">✖</span> Dolu</span></td>
+            </tr>
+            <tr>
+              <th scope="row">Dağ bisikleti</th>
+              <td class="num">120 TL</td>
+              <td class="num">500 TL</td>
+              <td>Sorunuz*</td>
+              <td><span class="durum durum-musait"><span aria-hidden="true">✔</span> Müsait</span></td>
+            </tr>
+            <tr>
+              <th scope="row">Çocuk bisikleti</th>
+              <td class="num">60 TL</td>
+              <td>Sorunuz*</td>
+              <td>Sorunuz*</td>
+              <td><span class="durum durum-musait"><span aria-hidden="true">✔</span> Müsait</span></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="scroll-ipucu">Tabloyu sağa kaydırarak tüm sütunları görebilirsiniz.</p>
+      <p class="small">* Bu seçenek için sabit fiyat yok; dükkânımıza sorabilirsiniz.</p>
+
+      <div class="note">
+        <strong><span aria-hidden="true">✔</span> Kask ve kilit ücretsiz</strong>
+        Her kiralamada kask ve kilit yanınızda, ek ücret yok.
+      </div>
+    </section>
+
+    <section class="wrap section" aria-labelledby="durum-baslik">
+      <h2 id="durum-baslik">Durum işaretleri</h2>
+      <p>Durumu yalnızca renkle değil, simge ve yazıyla da gösteriyoruz.</p>
+      <ul class="legend">
+        <li>
+          <span class="durum durum-musait"><span aria-hidden="true">✔</span> Müsait</span>
+          <span>Bu bisikleti şimdi kiralayabilirsiniz.</span>
+        </li>
+        <li>
+          <span class="durum durum-dolu"><span aria-hidden="true">✖</span> Dolu</span>
+          <span>Şu an boş bisiklet yok; biraz sonra tekrar bakın.</span>
+        </li>
+      </ul>
+    </section>
+
+    <section class="wrap section" aria-labelledby="secim-baslik">
+      <h2 id="secim-baslik">Hangi bisikleti seçmeli?</h2>
+      <div class="grid">
+        <article class="card">
+          <h3>Şehir bisikleti</h3>
+          <p>Düz sahil yolunda rahat ve keyifli sürüş için.</p>
+          <p class="price">Saatlik 80 TL · Günlük 350 TL</p>
+        </article>
+        <article class="card">
+          <h3>Dağ bisikleti</h3>
+          <p>Yokuşlar ve toprak yollar için daha dayanıklı seçenek.</p>
+          <p class="price">Saatlik 120 TL · Günlük 500 TL</p>
+        </article>
+        <article class="card">
+          <h3>Çocuk bisikleti</h3>
+          <p>Küçük sürücüler için; ailenizle birlikte sürmeye uygun.</p>
+          <p class="price">Saatlik 60 TL</p>
+        </article>
+      </div>
+
+      <div class="actions">
+        <a class="btn btn-primary" href="iletisim.html">Bize ulaşın</a>
+        <a class="btn btn-ghost" href="tamir.html">Tamir hizmetlerine bakın</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p><strong>Bisikletçi Pedal</strong> · Sahil yolu · Bisiklet tamiri ve kiralama</p>
+      <p class="small">© 2026 Bisikletçi Pedal · Ders projesi</p>
+    </div>
+  </footer>
+</body>
+</html>
