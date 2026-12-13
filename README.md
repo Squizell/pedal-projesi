@@ -55,7 +55,7 @@ Kartlar `ortak/stil.css` içinde şu kuralla dizilir: `grid-template-columns: re
 
 ## 11. hafta · Figma ana sayfa
 
-**Figma bağlantısı:** (buraya takımın ortak Figma dosyasının bağlantısı yapıştırılacak)
+**Figma bağlantısı:** https://www.figma.com/proto/hXa3EFBE1egesJel3bA6Yw/Bisiklet%C3%A7i-Pedal?t=ewFjKigqCrNqbVBh-1
 
 ### Tasarım ve kod yan yana (kartlar bölümü)
 
