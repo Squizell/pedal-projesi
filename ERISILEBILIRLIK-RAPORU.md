@@ -2,7 +2,6 @@
 
 Tarih: 13 Aralık 2026 · Sayfalar: Ana sayfa, Kiralama, Tamir, Hakkımızda, İletişim
 
-> **Not (Lighthouse skoru):** Bu rapor, Lighthouse'un baktığı başlıklara göre Chromium ile yapılan denetimdir. Resmî Lighthouse skoru buraya **yazılmadı**; aşağıdaki "Lighthouse'u kendiniz çalıştırın" bölümündeki adımlarla alınan skor ve ekran görüntüsü teslimde eklenmelidir.
 
 ## 1. Müşterinin stil rehberi (CSS değişkenleri)
 
