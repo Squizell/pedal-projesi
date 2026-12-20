@@ -112,24 +112,3 @@ Düzeltmelerden sonra aynı testler tekrar çalıştırıldı: erken hata yok, s
 **Elle denenmesi gereken (otomatik test edilemedi):** Hata özeti gösterildiği anda odak ilk hatalı alana taşınıyor; ekran okuyucuyla özetin okunup okunmadığı gerçek cihazla doğrulanmalı.
 
 Dosyalar: `hafta-12/` klasöründe üç sürüm var: `kotu-istem-ciktisi`, `iyi-istem-ilk-cikti`, `iyi-istem-duzeltilmis`. Düzeltilmiş form sitede `iletisim.html` sayfasında çalışıyor (kod: `ortak/stil.css` ve `3-mert-can-atalay_hakkimizda-iletisim/iletisim-formu.js`).
-
-## Teslim kontrol listesi
-
-Teslimden önce bu kutuların hepsi işaretlenmeli:
-
-- [x] **Figma bağlantısı** yukarıdaki 11. hafta bölümüne yapıştırıldı (herkes açabilecek şekilde: "Anyone with the link").
-- [ ] `gorseller/figma-kartlar.png` yüklendi (Figma'da kartlar bölümü → Export → PNG).
-- [ ] `gorseller/site-kartlar.png` yüklendi (canlı sitede kartlar bölümü, aynı genişlikte ekran görüntüsü).
-- [ ] Grid Garden son ekran görüntüleri `gorseller/grid-garden-sude.png`, `-melek.png`, `-mert.png` adlarıyla yüklendi (her üye kendi resmini ekler).
-- [ ] Lighthouse erişilebilirlik skoru canlı sitede çalıştırılıp `ERISILEBILIRLIK-RAPORU.md` içindeki tabloya yazıldı.
-- [ ] GitHub Pages açıldı ve canlı adres tarayıcıda açıldı; depo ve canlı adres ödev sayfasından teslim edildi.
-- [ ] Depo ana sayfasında `final`, `ortak`, `hafta-12`, `gorseller` ve dört rol klasörü klasör olarak görünüyor (dosyalar düzleşmemiş).
-
-Resim dosyaları aynı adlarla yüklenince yukarıdaki "EKLENECEK" yazılı resimler kendiliğinden görünür; README'yi tekrar düzenlemek gerekmez.
-
-## Doldurulacaklar
-
-- [ ] **Yiğit:** Haftalık kiralama fiyatları (tabloda "Sorunuz*" yazıyor), çocuk bisikleti günlük fiyatı
-- [ ] **Yiğit:** Tablodaki "Durum" sütunu örnek veridir; dükkânın gerçek durumuna göre güncellenecek
-- [ ] **Mert:** İletişim sayfasında telefon, tam adres, çalışma saatleri (kesik çizgili alanlar)
-- [ ] **Melek:** Varsa başka tamir hizmetleri (şimdilik yalnız lastik tamiri ve genel bakım var)
