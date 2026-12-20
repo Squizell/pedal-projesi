@@ -48,9 +48,6 @@ Kartlar `ortak/stil.css` içinde şu kuralla dizilir: `grid-template-columns: re
 
 | Üye | Son ekran |
 |---|---|
-| Sude Naz Altın | ![EKLENECEK: Sude Grid Garden ekran görüntüsü](gorseller/grid-garden-sude.png) |
-| Melek Arslan | ![EKLENECEK: Melek Grid Garden ekran görüntüsü](gorseller/grid-garden-melek.png) |
-| Mert Can Atalay | ![EKLENECEK: Mert Grid Garden ekran görüntüsü](gorseller/grid-garden-mert.png) |
 | Yiğit Metin Manav | ![Yiğit Grid Garden](gorseller/grid-garden-yigit.png) |
 
 ## 11. hafta · Figma ana sayfa
@@ -61,7 +58,7 @@ Kartlar `ortak/stil.css` içinde şu kuralla dizilir: `grid-template-columns: re
 
 | Figma tasarımı | Canlı site |
 |---|---|
-| ![EKLENECEK: Figma kartlar bölümü ekran görüntüsü](gorseller/figma-kartlar.png) | ![EKLENECEK: Sitedeki kartlar bölümü ekran görüntüsü](gorseller/site-kartlar.png) |
+| gorseller/figma-kartlar.png.jpg | gorseller/site-kartlar.png.jpg |
 
 ## 12. hafta · Müşteri sitesinin denetimi (iletişim formu)
 
