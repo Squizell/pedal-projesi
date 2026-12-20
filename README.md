@@ -58,7 +58,7 @@ Kartlar `ortak/stil.css` içinde şu kuralla dizilir: `grid-template-columns: re
 
 | Figma tasarımı | Canlı site |
 |---|---|
-| gorseller/figma-kartlar.png.jpg | gorseller/site-kartlar.png.jpg |
+| gorseller/figma-kartlar.png | gorseller/site-kartlar.png |
 
 ## 12. hafta · Müşteri sitesinin denetimi (iletişim formu)
 
