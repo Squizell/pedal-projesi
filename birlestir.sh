@@ -13,6 +13,7 @@ mkdir -p final/ortak
 
 for klasor in 1-*/ 2-*/ 3-*/ 4-*/; do
   cp "$klasor"*.html final/
+  cp "$klasor"*.js final/ 2>/dev/null || true
 done
 cp ortak/stil.css final/ortak/
 

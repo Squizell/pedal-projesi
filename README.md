@@ -48,20 +48,87 @@ Kartlar `ortak/stil.css` içinde şu kuralla dizilir: `grid-template-columns: re
 
 | Üye | Son ekran |
 |---|---|
-| Sude Naz Altın | ![Sude Grid Garden](gorseller/grid-garden.png) |
-| Melek Arslan | ![Melek Grid Garden](gorseller/grid-garden.png) |
-| Mert Can Atalay | ![Mert Grid Garden](gorseller/grid-garden.png) |
-| Yiğit Metin Manav | ![Yiğit Grid Garden](gorseller/grid-garden.png) |
+| Sude Naz Altın | ![EKLENECEK: Sude Grid Garden ekran görüntüsü](gorseller/grid-garden-sude.png) |
+| Melek Arslan | ![EKLENECEK: Melek Grid Garden ekran görüntüsü](gorseller/grid-garden-melek.png) |
+| Mert Can Atalay | ![EKLENECEK: Mert Grid Garden ekran görüntüsü](gorseller/grid-garden-mert.png) |
+| Yiğit Metin Manav | ![Yiğit Grid Garden](gorseller/grid-garden-yigit.png) |
 
 ## 11. hafta · Figma ana sayfa
 
-**Figma bağlantısı:** https://www.figma.com/proto/hXa3EFBE1egesJel3bA6Yw/Bisiklet%C3%A7i-Pedal?t=ewFjKigqCrNqbVBh-1
+**Figma bağlantısı:** EKLENECEK (Figma → Share → Anyone with the link → Copy link, buraya yapıştır)
 
 ### Tasarım ve kod yan yana (kartlar bölümü)
 
 | Figma tasarımı | Canlı site |
 |---|---|
-| ![Figma kartlar](gorseller/figma-kartlar.png) | ![Site kartlar](gorseller/site-kartlar.png) |
+| ![EKLENECEK: Figma kartlar bölümü ekran görüntüsü](gorseller/figma-kartlar.png) | ![EKLENECEK: Sitedeki kartlar bölümü ekran görüntüsü](gorseller/site-kartlar.png) |
+
+## 12. hafta · Müşteri sitesinin denetimi (iletişim formu)
+
+**Yöntem notu:** İki istemin çıktısı da Claude ile aynı sohbette üretildi. Kötü istemin çıktısı yalnızca o tek cümleye göre yazıldı. Denetimde otomatik tarayıcı testleri (Chromium ile 360 px telefon genişliği) ve kod okuma kullanıldı. Ekran okuyucuyla elle deneme yapılmadı.
+
+### Kötü istem
+
+> Bana bir iletişim formu yap.
+
+### İyi istem
+
+> Bisikletçi Pedal (sahil yolunda bisiklet tamir ve kiralama dükkânı) sitesi için statik bir iletişim formu bölümü yaz. Yalnızca HTML, CSS ve düz JavaScript; kütüphane ve sunucu kodu yok. Sayfa Türkçe, hedef kitle telefondan bakan gençler ve aileler; ortaklardan biri kırmızı-yeşil renk körü. Renkleri yalnızca ortak stil dosyasındaki `--renk-ana`, `--renk-koyu`, `--renk-vurgu`, `--renk-metin`, `--renk-zemin` değişkenlerinden al, hex renk yazma. Alanlar: ad soyad (en az 2 karakter), e-posta, konu (Kiralama sorusu / Tamir randevusu / Diğer), mesaj (10–500 karakter, karakter sayacı). Her alanın görünür label'ı olsun, doğru type ve autocomplete kullan. Hatalar yalnız renkle değil ⚠ simgesi + yazıyla verilsin; `aria-invalid`, `aria-describedby` ve hata özeti için `role="alert"` kullan. Geçerliyse ✔ "Mesajınız alındı" göster ve formu temizle. Girdiyi `innerHTML` ile basma. Dokunma hedefleri en az 44 px, 360 px'te yatay kaydırma olmasın, klavyeyle tam kullanılabilsin, odak çerçevesi görünsün.
+
+### Denetim listesi ve puanlar (0 = kaldı, 0,5 = kısmen, 1 = geçti)
+
+| # | Ölçüt | Kötü istem | İyi istem (ilk çıktı) | İyi istem (düzeltilmiş) |
+|---|---|---|---|---|
+| 1 | Her alanın etiketi `for`/`id` ile bağlı | 0 | 1 | 1 |
+| 2 | Doğru `type` ve `autocomplete` | 0,5 | 1 | 1 |
+| 3 | Zorunlu alanlar yazıyla belirtilmiş | 0 | 1 | 1 |
+| 4 | Doğrulama kuralları çalışıyor (ad ≥ 2, e-posta biçimi, mesaj 10–500) | 0,5 | 0,5 | 1 |
+| 5 | Hata simge + yazıyla (yalnız renk değil) | 0 | 1 | 1 |
+| 6 | `aria-invalid` ve `aria-describedby` | 0 | 1 | 1 |
+| 7 | Hata özeti `role="alert"` | 0 | 1 | 1 |
+| 8 | Başarı ✔ + yazı, form temizleniyor | 0 | 1 | 1 |
+| 9 | Girdi `innerHTML` ile basılmıyor | 1 | 1 | 1 |
+| 10 | Renkler yalnız stil değişkenlerinden (hex yok) | 0 | 0,5 | 1 |
+| 11 | 360 px'te yatay kaydırma yok, dokunma hedefi ≥ 44 px | 0 | 1 | 1 |
+| 12 | Klavyeyle kullanım, görünür odak | 1 | 1 | 1 |
+| 13 | İstenen tüm özellikler var (konu alanı, karakter sayacı) | 0 | 1 | 1 |
+| | **Toplam (13 üzerinden)** | **3** | **12** | **13** |
+
+**Karşılaştırma:** Kötü istem çalışan ama yalnızca işe yarar bir form üretti: etiketler alana bağlı değil (`for` yok), 400 px sabit genişlik 360 px telefonda yatay kaydırma çıkarıyor, renkler kodun içine yazılmış (`#007bff`, `#f4f4f4` …), hata mesajı, konu alanı ve karakter sayacı yok. İyi istem aynı işi proje kurallarına uyan, erişilebilir bir forma dönüştürdü; ama hatasız değildi.
+
+| Kötü istem çıktısı (360 px) | İyi istem çıktısı (360 px) |
+|---|---|
+| ![Kötü istem](hafta-12/gorseller/kotu-istem-360px.png) | ![İyi istem](hafta-12/gorseller/iyi-istem-360px.png) |
+
+### Denetim raporu: iyi istemin kodunda bulunan hatalar
+
+| # | Hata | Nasıl bulundu | Düzeltme |
+|---|---|---|---|
+| 1 | CSS'te `background: #fff;` yazılmış; istemde "hex renk yazma" denmişti | Kodda `#` araması | `var(--bg)` kullanıldı |
+| 2 | Karakter sayacında `aria-live="polite"`: ekran okuyucu her tuş vuruşunda sayıyı okur (yazmayı bozar) | Kod incelemesi (ekran okuyucuyla elle denenmedi) | `aria-live` sayaçtan kaldırıldı; gizli duyuru alanı yalnız 450. ve 501. karakterde bilgi veriyor |
+| 3 | Boş alanlardan Tab ile geçerken henüz yazılmamış alanlarda hata çıkıyor (ad ve e-posta) | Otomatik test: boş formda iki kez Tab → iki hata göründü | `blur` olayında boş ve hatasız alan atlanıyor |
+| 4 | `maxlength="500"` fazla karakteri sessizce kesiyor; "en fazla 500" kuralı hiç çalışmıyor (ölü kod) | Test: 600 karakter yazınca değer 500'de kaldı, hata yok | `maxlength` kaldırıldı; sayaç "520 / 500 · 20 karakter fazla" + ⚠ gösteriyor, gönderimde hata veriyor |
+| 5 | Başarı mesajı kullanıcı yeni yazmaya başlayınca da ekranda kalıyor | Test: gönderdikten sonra `#ad` alanına yazınca mesaj görünür kaldı | Forma yazılınca başarı mesajı gizleniyor |
+
+Düzeltmelerden sonra aynı testler tekrar çalıştırıldı: erken hata yok, sayaç ve hata mesajı doğru, başarı mesajı kalkıyor, sayfada JavaScript hatası yok, 360 px'te yatay kaydırma yok.
+
+**Elle denenmesi gereken (otomatik test edilemedi):** Hata özeti gösterildiği anda odak ilk hatalı alana taşınıyor; ekran okuyucuyla özetin okunup okunmadığı gerçek cihazla doğrulanmalı.
+
+Dosyalar: `hafta-12/` klasöründe üç sürüm var: `kotu-istem-ciktisi`, `iyi-istem-ilk-cikti`, `iyi-istem-duzeltilmis`. Düzeltilmiş form sitede `iletisim.html` sayfasında çalışıyor (kod: `ortak/stil.css` ve `3-mert-can-atalay_hakkimizda-iletisim/iletisim-formu.js`).
+
+## Teslim kontrol listesi
+
+Teslimden önce bu kutuların hepsi işaretlenmeli:
+
+- [ ] **Figma bağlantısı** yukarıdaki 11. hafta bölümüne yapıştırıldı (herkes açabilecek şekilde: "Anyone with the link").
+- [ ] `gorseller/figma-kartlar.png` yüklendi (Figma'da kartlar bölümü → Export → PNG).
+- [ ] `gorseller/site-kartlar.png` yüklendi (canlı sitede kartlar bölümü, aynı genişlikte ekran görüntüsü).
+- [ ] Grid Garden son ekran görüntüleri `gorseller/grid-garden-sude.png`, `-melek.png`, `-mert.png` adlarıyla yüklendi (her üye kendi resmini ekler).
+- [ ] Lighthouse erişilebilirlik skoru canlı sitede çalıştırılıp `ERISILEBILIRLIK-RAPORU.md` içindeki tabloya yazıldı.
+- [ ] GitHub Pages açıldı ve canlı adres tarayıcıda açıldı; depo ve canlı adres ödev sayfasından teslim edildi.
+- [ ] Depo ana sayfasında `final`, `ortak`, `hafta-12`, `gorseller` ve dört rol klasörü klasör olarak görünüyor (dosyalar düzleşmemiş).
+
+Resim dosyaları aynı adlarla yüklenince yukarıdaki "EKLENECEK" yazılı resimler kendiliğinden görünür; README'yi tekrar düzenlemek gerekmez.
 
 ## Doldurulacaklar
 

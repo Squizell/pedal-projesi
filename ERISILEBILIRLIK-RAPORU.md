@@ -2,6 +2,7 @@
 
 Tarih: 13 Aralık 2026 · Sayfalar: Ana sayfa, Kiralama, Tamir, Hakkımızda, İletişim
 
+> **Not (Lighthouse skoru):** Bu rapor, Lighthouse'un baktığı başlıklara göre Chromium ile yapılan denetimdir. Resmî Lighthouse skoru buraya **yazılmadı**; aşağıdaki "Lighthouse'u kendiniz çalıştırın" bölümündeki adımlarla alınan skor ve ekran görüntüsü teslimde eklenmelidir.
 
 ## 1. Müşterinin stil rehberi (CSS değişkenleri)
 
@@ -54,3 +55,23 @@ Kontrast hesapları (başlıca çiftler):
 - İletişim sayfasında telefon, tam adres ve çalışma saatleri henüz yok (kesik çizgili alanlar).
 - Haftalık kiralama fiyatları verilmediği için tabloda "Sorunuz*" yazıyor.
 - Durum sütunu örnek veridir.
+
+## 5. Lighthouse sonucu (canlı sitede çalıştırılacak)
+
+Aşağıdaki tablo canlı site açıldıktan sonra doldurulacak. Skorlar şu an boştur; uydurulmamıştır.
+
+| Sayfa | Accessibility skoru (Mobile) | Lighthouse'un uyardığı maddeler | Düzeltme |
+|---|---|---|---|
+| Ana sayfa | EKLENECEK /100 | | |
+| Kiralama | EKLENECEK /100 | | |
+| Tamir | EKLENECEK /100 | | |
+| Hakkımızda | EKLENECEK /100 | | |
+| İletişim | EKLENECEK /100 | | |
+
+### Nasıl çalıştırılır
+
+1. Siteyi Chrome'da açın (XAMPP: `http://localhost/pedal/` ya da GitHub Pages adresi).
+2. `F12` → **Lighthouse** sekmesi.
+3. Yalnızca **Accessibility** kutusunu işaretleyin; **Mobile** seçin → **Analyze page load**.
+4. Çıkan skorun ekran görüntüsünü alın; her sayfa için tekrarlayın (en az Ana sayfa ve Kiralama).
+5. Lighthouse bir uyarı çıkarırsa (örneğin "Contrast" ya da "Links do not have a discernible name") ilgili sayfanın sahibine iletin; düzeltince `./birlestir.sh` ile final'i yenileyin.
