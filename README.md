@@ -48,11 +48,14 @@ Kartlar `ortak/stil.css` içinde şu kuralla dizilir: `grid-template-columns: re
 
 | Üye | Son ekran |
 |---|---|
+| Sude Naz Altın | ![EKLENECEK: Sude Grid Garden ekran görüntüsü](gorseller/grid-garden-sude.png) |
+| Melek Arslan | ![EKLENECEK: Melek Grid Garden ekran görüntüsü](gorseller/grid-garden-melek.png) |
+| Mert Can Atalay | ![EKLENECEK: Mert Grid Garden ekran görüntüsü](gorseller/grid-garden-mert.png) |
 | Yiğit Metin Manav | ![Yiğit Grid Garden](gorseller/grid-garden-yigit.png) |
 
 ## 11. hafta · Figma ana sayfa
 
-**Figma bağlantısı:** EKLENECEK (Figma → Share → Anyone with the link → Copy link, buraya yapıştır)
+**Figma bağlantısı:** [Bisikletçi Pedal · Figma tasarımı](https://www.figma.com/design/hXa3EFBE1egesJel3bA6Yw/Bisikletçi-Pedal?t=qSuSt5q5XkjBJRCh-0)
 
 ### Tasarım ve kod yan yana (kartlar bölümü)
 
@@ -117,7 +120,7 @@ Dosyalar: `hafta-12/` klasöründe üç sürüm var: `kotu-istem-ciktisi`, `iyi-
 
 Teslimden önce bu kutuların hepsi işaretlenmeli:
 
-- [ ] **Figma bağlantısı** yukarıdaki 11. hafta bölümüne yapıştırıldı (herkes açabilecek şekilde: "Anyone with the link").
+- [x] **Figma bağlantısı** yukarıdaki 11. hafta bölümüne yapıştırıldı (herkes açabilecek şekilde: "Anyone with the link").
 - [ ] `gorseller/figma-kartlar.png` yüklendi (Figma'da kartlar bölümü → Export → PNG).
 - [ ] `gorseller/site-kartlar.png` yüklendi (canlı sitede kartlar bölümü, aynı genişlikte ekran görüntüsü).
 - [ ] Grid Garden son ekran görüntüleri `gorseller/grid-garden-sude.png`, `-melek.png`, `-mert.png` adlarıyla yüklendi (her üye kendi resmini ekler).
