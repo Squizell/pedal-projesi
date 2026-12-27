@@ -1,0 +1,60 @@
+.iletisim-formu {
+  max-width: 640px;
+  margin: 0 auto;
+  padding: 24px 16px;
+  color: var(--renk-metin);
+  font-family: var(--font-metin);
+}
+.iletisim-formu h2 { font-family: var(--font-baslik); }
+.form-not { color: var(--renk-metin); font-size: .95rem; }
+
+.alan { margin-bottom: 18px; }
+.alan label { display: block; font-weight: 700; margin-bottom: 6px; }
+
+.alan input,
+.alan select,
+.alan textarea {
+  width: 100%;
+  min-height: 48px;
+  padding: 10px 12px;
+  font: inherit;
+  color: var(--renk-metin);
+  background: #fff;
+  border: 2px solid var(--renk-metin);
+  border-radius: 10px;
+}
+.alan textarea { min-height: 140px; resize: vertical; }
+
+.alan input:focus-visible,
+.alan select:focus-visible,
+.alan textarea:focus-visible,
+.iletisim-formu .btn:focus-visible {
+  outline: 3px solid var(--renk-koyu);
+  outline-offset: 3px;
+}
+
+/* Hatalı alan: renk + kesik çerçeve + ⚠ yazısı */
+.alan [aria-invalid="true"] {
+  border-style: dashed;
+  border-color: var(--renk-koyu);
+  background: var(--renk-zemin);
+}
+.alan-hata { margin: 6px 0 0; font-weight: 700; color: var(--renk-koyu); }
+.alan-hata::before { content: "⚠ "; }
+.sayac { margin: 4px 0 0; font-size: .9rem; text-align: right; }
+
+.form-mesaj {
+  padding: 14px 16px;
+  margin-bottom: 18px;
+  border-radius: 12px;
+  font-weight: 700;
+}
+.form-hata { background: var(--renk-vurgu); color: var(--renk-metin); border: 2px dashed var(--renk-metin); }
+.form-basari { background: var(--renk-zemin); color: var(--renk-koyu); border: 2px solid var(--renk-ana); }
+.form-hata ul { margin: 8px 0 0; padding-left: 20px; }
+.form-hata a { color: var(--renk-metin); }
+.iletisim-formu .btn { min-width: 44px; min-height: 48px; cursor: pointer; }
+
+@media (max-width: 400px) {
+  .iletisim-formu { padding: 16px 12px; }
+}
